@@ -1,0 +1,10 @@
+filename,defect_class,source_split,source_index,height,width
+none_real_test.npy,none,Test,639663,26,26
+loc_real_test.npy,Loc,Test,639674,26,26
+edge_loc_real_test.npy,Edge-Loc,Test,639693,26,26
+center_real_test.npy,Center,Test,639925,26,26
+random_real_test.npy,Random,Test,639962,26,26
+scratch_real_test.npy,Scratch,Test,640414,26,26
+edge_ring_real_test.npy,Edge-Ring,Test,640687,26,26
+near_full_real_test.npy,Near-full,Test,641334,26,26
+donut_real_test.npy,Donut,Test,644803,26,26
